@@ -23,7 +23,7 @@ against strain ratings (`src/data/strains.ts`) in `src/data/match.ts`.
 
 ## Art
 
-- `public/cards/card-1..9.svg` – léo's cards, vectorised in Illustrator, split one file per card (titles are rendered by the app).
+- `public/cards/card-1..9.svg` – jp's cards, vectorised in Illustrator, split one file per card (titles are rendered by the app).
 - `public/art/pinguim.svg` – the penguin mascot, traced from the original sketch.
 
 ## Run
