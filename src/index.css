@@ -136,3 +136,11 @@ button { font: inherit; }
 .anim-float { animation: float 3s ease-in-out infinite; }
 .anim-sway { animation: sway 2.6s ease-in-out infinite; transform-origin: 50% 100%; }
 @media (prefers-reduced-motion: reduce) { [class*='anim-'] { animation: none !important; } }
+
+/* léo's tagline (Chalkduster in Illustrator; Chalkboard SE on iPhone) */
+.tagline {
+  font-family: Chalkduster, 'Chalkboard SE', 'Chalkboard', 'Comic Sans MS', 'Marker Felt', cursive;
+  font-size: 30px; font-weight: 700; margin: 0; text-align: center;
+  transform: rotate(-4deg); color: var(--ink);
+  text-shadow: 2px 2px 0 #efed8a;
+}
