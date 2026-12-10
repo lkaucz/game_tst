@@ -18,8 +18,6 @@ guided by Pingu the penguin (from léo's hand-drawn sketches).
 Recommendations are computed from effect weights (`src/data/moods.ts`, `src/data/activities.ts`)
 against strain ratings (`src/data/strains.ts`) in `src/data/match.ts`.
 
-> ⚠️ **All strain data is placeholder.** Ratings, percentages and notes are examples to drive the UI.
-> Replace `src/data/strains.ts` with the shop's real menu.
 
 ## Art
 
