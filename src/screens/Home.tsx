@@ -7,6 +7,7 @@ import { ActivityCard } from '../components/ActivityCard'
 export function Home() {
   return (
     <>
+      <p className="tagline">Find the weed</p>
       <header className="hero">
         <Penguin anim="bounce" size={110} />
         <div className="bubble">
