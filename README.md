@@ -35,3 +35,11 @@ npm run build    # static site in dist/ (relative paths, works on GitHub Pages)
 ```
 
 Stack: Vite + React + TypeScript, no backend.
+
+## Install on iPhone
+
+Published by `.github/workflows/pages.yml` on every push to `main`
+(needs Settings › Pages › Source = **GitHub Actions**):
+https://lkaucz.github.io/game_tst/
+
+Open it in Safari → Share → **Add to Home Screen**.

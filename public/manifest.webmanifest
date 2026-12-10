@@ -1,0 +1,14 @@
+{
+  "name": "Pingu's Picks",
+  "short_name": "Pingu's Picks",
+  "description": "Pick a strain by mood or activity",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#f4a23a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
