@@ -18,12 +18,10 @@ guided by Pingu the penguin (from léo's hand-drawn sketches).
 Recommendations are computed from effect weights (`src/data/moods.ts`, `src/data/activities.ts`)
 against strain ratings (`src/data/strains.ts`) in `src/data/match.ts`.
 
-> ⚠️ **All strain data is placeholder.** Ratings, percentages and notes are examples to drive the UI.
-> Replace `src/data/strains.ts` with the shop's real menu.
 
 ## Art
 
-- `public/cards/card-1..9.svg` – léo's cards, vectorised in Illustrator, split one file per card (titles are rendered by the app).
+- `public/cards/card-1..9.svg` – jp's cards, vectorised in Illustrator, split one file per card (titles are rendered by the app).
 - `public/art/pinguim.svg` – the penguin mascot, traced from the original sketch.
 
 ## Run
