@@ -1,7 +1,7 @@
 # Pingu's Picks · strain finder
 
 Mobile-first web app that helps a visitor of an Amsterdam coffeeshop pick a strain,
-guided by Pingu the penguin (from léo's hand-drawn sketches).
+guided by Pingu the penguin (from Léo's hand-drawn sketches).
 
 ## Flow
 
@@ -30,9 +30,38 @@ against strain ratings (`src/data/strains.ts`) in `src/data/match.ts`.
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # static site in dist/ (relative paths, works on GitHub Pages)
+npm run preview  # serve the built dist/ locally
+npm run lint     # oxlint
 ```
 
 Stack: Vite + React + TypeScript, no backend.
+
+## Project structure
+
+```
+index.html                 entry HTML (PWA meta tags)
+public/
+  art/pinguim.svg          penguin mascot
+  cards/card-1..9.svg      activity cards
+  icons/, manifest.webmanifest   home-screen icons + PWA manifest
+src/
+  main.tsx, App.tsx        bootstrap + screen switch
+  router.ts                tiny hash router
+  screens/                 Home, Mood, Strain, Activities, Activity, Catalog
+  components/              Nav, Penguin, ActivityCard, StrainRow, StrainBadge, Stars
+  data/
+    types.ts               shared types
+    strains.ts             strain catalog and 1–5 ★ effect ratings
+    effects.ts             effect labels and emojis
+    moods.ts               mood → effect weights
+    activities.ts          activity → effect weights
+    match.ts               scoring (% match) used for recommendations
+    reviews.ts             example reviews + visitor reviews in localStorage
+.github/workflows/pages.yml  build + deploy to GitHub Pages
+```
+
+To add a strain, append an entry to `src/data/strains.ts`; it shows up in the catalog and in the
+mood/activity recommendations automatically.
 
 ## Install on iPhone
 
